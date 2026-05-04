@@ -1,0 +1,39 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    border: 3px solid black;
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    border: 2px solid #00bcd4;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Content */
+.content-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px; /* biar ada jarak antar box */
+    flex-wrap: wrap; /* biar tidak rusak di layar kecil */
+}
+
+.box {
+    flex: 1;
+    min-width: 150px; /* supaya tetap rapi di mobile */
+    height: 150px;
+    border: 2px solid #cddc39;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
